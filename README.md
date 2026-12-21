@@ -31,6 +31,7 @@
 | Project | What I built |
 |:--|:--|
 | [**Dungeon Well**](https://play.google.com/store/apps/details?id=com.dungeonwell.game) · Android release | A Godot mining roguelite built around digging, camp rewards, boss encounters, and town upgrades. Post-launch work includes early-game onboarding, a redesigned in-game shop, and a player-toggleable vein-breaking upgrade. |
+| **Slime Plop** · Android closed testing | A physics-based merge puzzle built in Godot. Drop matching slimes into a jar to merge them into bigger ones, and keep the pile below the limit. |
 
 ### 📚 Learning & Productivity
 | Project | What it does |
@@ -50,7 +51,6 @@
 | Project | What it does |
 |:--|:--|
 | [**Idle Factory Tycoon**](https://github.com/mertmnvv/IdleFactoryTycoon) | Unity idle factory game with upgrades, passive production, save/load, and offline progress. |
-| **Gaye & Şerbet** 🔒 | Unity 6 puzzle game prototype with a custom puzzle runtime and chain effects. |
 
 ### 🌈 Web & Other Products
 | Project | What it does |
