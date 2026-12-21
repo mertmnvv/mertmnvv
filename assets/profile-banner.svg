@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-labelledby="title desc">
+  <title id="title">Mert Manav — game and software developer</title>
+  <desc id="desc">Studio profile banner with a mint pixel slime and violet ore inside a dark mine shaft.</desc>
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101a2e"/><stop offset="1" stop-color="#101523"/></linearGradient>
+    <linearGradient id="gem" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#d7c7ff"/><stop offset="1" stop-color="#946dec"/></linearGradient>
+    <linearGradient id="slime" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#8af5cb"/><stop offset="1" stop-color="#43ccaf"/></linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#365363" stroke-opacity=".28"/></pattern>
+    <clipPath id="art"><rect x="651" y="0" width="269" height="300" rx="16"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="918" height="298" rx="17" fill="url(#body)" stroke="#516277" stroke-width="2"/>
+  <g clip-path="url(#art)">
+    <path d="M676 1H920V300H607V238H631V172H652V105H676Z" fill="#182c3c"/>
+    <path d="M651 0H920V300H651Z" fill="url(#grid)"/>
+    <path d="M918 46H873V104H845V125H799V155H773V186H718V226H686V299H920Z" fill="#242a46"/>
+    <path d="M919 202H874V229H829V260H783V299H919Z" fill="#313152"/>
+    <path d="M682 164H855V168H682Z" fill="#456275"/>
+    <path d="M657 236H909V244H657Z" fill="#406575"/>
+    <path d="M692 125V232M713 125V232M692 143H713M692 162H713M692 181H713M692 200H713M692 219H713" stroke="#507789" stroke-width="4"/>
+    <path d="M782 92l24 18-24 35-24-35Z" fill="url(#gem)"/>
+    <path d="m782 92 9 18-9 35-9-35Z" fill="#eadbff" fill-opacity=".8"/>
+    <path d="M758 110h48" stroke="#b298ff" stroke-width="2"/>
+    <path d="M810 198h10v-10h48v10h10v10h10v24h-10v7h-68v-7h-10v-24h10Z" fill="url(#slime)"/>
+    <path d="M829 211h6v9h-6Zm23 0h6v9h-6Z" fill="#183b47"/>
+    <path d="M839 224h9v3h-9Z" fill="#183b47"/>
+    <path d="M829 197h13v4h-13Z" fill="#caffeb"/>
+    <path d="M740 63v18m-9-9h18m121 20v14m-7-7h14m-30 44v12m-6-6h12" stroke="#b6a1f5" stroke-width="2"/>
+  </g>
+  <g font-family="ui-monospace, Menlo, Consolas, monospace">
+    <rect x="40" y="39" width="150" height="35" rx="6" fill="#243847"/>
+    <circle cx="58" cy="56.5" r="4.5" fill="#83f1c8"/>
+    <text x="71" y="62" fill="#a9f3d7" font-size="13" font-weight="700" letter-spacing="1.5">MNV STUDIO</text>
+    <text x="41" y="246" fill="#a5b7cb" font-size="16" letter-spacing=".8">GAMES / MOBILE / WEB</text>
+  </g>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="38" y="146" fill="#f2f7ff" font-size="70" font-weight="750" letter-spacing="-2">Mert Manav</text>
+    <text x="42" y="187" fill="#c9d8ea" font-size="23">Game &amp; Software Developer</text>
+  </g>
+  <path d="M42 213h44" stroke="#83f1c8" stroke-width="3" stroke-linecap="round"/>
+</svg>
