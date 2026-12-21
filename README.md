@@ -20,26 +20,24 @@ A mining roguelite where you dig for ore, choose rewards at rest camps, fight bo
 
 A physics-based merge puzzle: drop slimes into a jar, combine matching ones, and keep the pile below the limit. Where a slime lands matters as much as which one you drop.
 
-## Selected software projects
+## Recent software projects
 
 - **Matematikle Barış Hoca** · Lesson booking and scheduling for students, teachers, and admins. [Visit the platform](https://matematiklebarishoca.com)
 - **YDT Focus** · Language-exam preparation with vocabulary practice, spaced repetition, and progress tracking. [View the repository](https://github.com/mertmnvv/ydtfocusv2)
-- **Vespera** · Exam preparation with shared study rooms, synced calendars and tasks, and a Flutter app. [View the repository](https://github.com/mertmnvv/vespera)
-- **Perla** · An e-commerce admin panel for products, inventory, and orders. [View the repository](https://github.com/mertmnvv/Perla)
 
 <details>
 <summary>More projects</summary>
 
-- [Idle Factory Tycoon](https://github.com/mertmnvv/IdleFactoryTycoon) · Unity idle game with upgrades and offline progress.
 - [QuestFit](https://github.com/mertmnvv/questfit) · Fitness and wellness app built around daily quests.
 - [Astrifer](https://github.com/mertmnvv/astrifer) · Configurator for personalized star maps.
-- **Private projects:** Restaurant POS, Mangais (an offline Android manga reader), and Orbis (restaurant delivery and courier tracking).
+- **Mangais** · Flutter Android manga reader with offline reading and an on-device library. Private repository.
+- **Orbis** · Restaurant delivery and courier tracking. Private repository.
 
 </details>
 
 ## Toolkit
 
-- **Games:** Godot, GDScript, Unity, C#
+- **Games:** Godot, GDScript
 - **Mobile:** Flutter, Dart, React Native, Expo
 - **Web:** Next.js, React, TypeScript, JavaScript, Tailwind CSS
-- **Backend & delivery:** Node.js, .NET, PostgreSQL, Firebase, Supabase, Docker, Cloudflare
+- **Backend & delivery:** Node.js, PostgreSQL, Firebase, Supabase, Docker, Cloudflare
