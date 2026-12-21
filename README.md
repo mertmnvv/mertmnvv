@@ -5,7 +5,7 @@
 <h1 align="center">Hey, I'm Mert 👋</h1>
 <p align="center">
   <b>🎮 Game Developer &nbsp;·&nbsp; 📱 Mobile App Developer &nbsp;·&nbsp; 💻 Full-Stack Developer</b><br/>
-  I turn ideas into useful apps, playful games, and thoughtful digital products.
+  I build and ship mobile games with MNV Studio, and develop mobile apps and full-stack web products.
 </p>
 
 <p align="center">
@@ -20,12 +20,17 @@
 
 | 🎯 Focus | 🛠️ What I enjoy building |
 |:--|:--|
-| 🎮 **Games** | Unity prototypes, game systems, progression loops, and playful interactions |
+| 🎮 **Games** | Godot/GDScript and Unity/C#; mobile gameplay, onboarding, progression, and post-launch updates |
 | 📱 **Mobile apps** | Flutter and React Native apps with practical, polished user experiences |
 | 🌐 **Web products** | Full-stack platforms, dashboards, booking flows, and e-commerce tools |
 | 🧠 **Learning tools** | Products that make studying, planning, and progress easier to manage |
 
 ## 🚀 Featured Projects
+
+### 🎮 MNV Studio
+| Project | What I built |
+|:--|:--|
+| [**Dungeon Well**](https://play.google.com/store/apps/details?id=com.dungeonwell.game) · Android release | A Godot mining roguelite built around digging, camp rewards, boss encounters, and town upgrades. Post-launch work includes early-game onboarding, a redesigned in-game shop, and a player-toggleable vein-breaking upgrade. |
 
 ### 📚 Learning & Productivity
 | Project | What it does |
@@ -60,6 +65,8 @@
 
 ### 📱 Mobile & 🎮 Games
 <p>
+  <img src="https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white" alt="Godot" />
+  <img src="https://img.shields.io/badge/GDScript-355570?style=for-the-badge&logo=godotengine&logoColor=white" alt="GDScript" />
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
